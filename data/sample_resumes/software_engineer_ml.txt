@@ -1,0 +1,28 @@
+Priya Sharma
+
+Software Engineer | Python & ML Specialist
+
+CONTACT
+Email: priya.sharma@email.com | Phone: +1-555-0101 | LinkedIn: linkedin.com/in/priyasharma
+
+SUMMARY
+Results-driven Software Engineer with 5+ years of experience designing and deploying machine learning systems at scale. Passionate about building data-intensive Python applications and contributing to open-source NLP tooling.
+
+EXPERIENCE
+Senior Software Engineer — DataWave AI, San Francisco, CA (2021–Present)
+- Architected a real-time recommendation engine using Python, FastAPI, and TensorFlow serving 2M daily requests
+- Built end-to-end ML pipelines with Scikit-learn and Pandas for customer churn prediction (AUC 0.91)
+- Deployed models on AWS using Docker, Kubernetes, and CI/CD pipelines via GitHub Actions
+- Led a team of 3 engineers to migrate legacy services to microservices architecture
+
+Software Engineer — CodeCraft Solutions, Bangalore, India (2019–2021)
+- Developed REST APIs using Django and Flask for internal analytics dashboards
+- Implemented NLP text classification models using PyTorch and Hugging Face Transformers
+- Reduced data processing latency by 40% through Apache Spark optimisation
+
+EDUCATION
+M.S. Computer Science — Stanford University (2019)
+B.Tech Computer Science and Engineering — IIT Delhi (2017)
+
+SKILLS
+Python, Java, TensorFlow, PyTorch, Scikit-learn, Pandas, NumPy, SQL, PostgreSQL, MongoDB, AWS, Docker, Kubernetes, FastAPI, Django, Flask, Git, CI/CD, Machine Learning, Deep Learning, NLP, REST, Microservices, Linux, Agile

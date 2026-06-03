@@ -1,0 +1,34 @@
+Sarah Williams
+
+Product Manager
+
+CONTACT
+Email: sarah.williams@email.com | Phone: +1-555-0505 | LinkedIn: linkedin.com/in/sarahwilliams
+
+SUMMARY
+Product Manager with 7 years of experience driving product strategy and execution for B2B SaaS platforms. Track record of launching products that generated $10M+ in ARR through data-driven decision making and cross-functional leadership.
+
+EXPERIENCE
+Senior Product Manager — SaaSForge, San Francisco, CA (2021–Present)
+- Defined product roadmap for a $15M ARR analytics platform serving 500+ enterprise customers
+- Led discovery and launch of 3 major features using Jobs-to-be-Done framework, increasing user retention by 18%
+- Managed a cross-functional team of 12 engineers, 3 designers, and 2 data analysts
+- Implemented data-driven prioritisation using RICE scoring and OKR alignment
+
+Product Manager — GrowthHub, Boston, MA (2019–2021)
+- Owned the onboarding and activation funnel, improving Day-7 activation rate from 35% to 52%
+- Designed and executed A/B tests across 15 product experiments per quarter
+- Partnered with engineering to build internal tools that reduced support tickets by 40%
+- Created comprehensive PRDs, user stories, and acceptance criteria for agile sprint planning
+
+Associate Product Manager — TechStart Inc., New York, NY (2017–2019)
+- Conducted user research interviews with 100+ customers to identify pain points and feature opportunities
+- Analysed product usage data using SQL, Mixpanel, and Amplitude to inform roadmap decisions
+- Collaborated with UX designers to create wireframes and prototypes in Figma
+
+EDUCATION
+M.B.A. — Harvard Business School (2017)
+B.A. Economics — University of California, Berkeley (2015)
+
+SKILLS
+Product Management, A/B Testing, Data Analysis, SQL, Excel, JIRA, Figma, Agile, Scrum, Communication, Leadership, Problem Solving, Tableau, Python

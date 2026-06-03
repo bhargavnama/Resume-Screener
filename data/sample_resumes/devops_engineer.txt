@@ -1,0 +1,32 @@
+Rajesh Patel
+
+DevOps Engineer
+
+CONTACT
+Email: rajesh.patel@email.com | Phone: +1-555-0404 | LinkedIn: linkedin.com/in/rajeshpatel
+
+SUMMARY
+DevOps Engineer with 6 years of experience building and managing cloud infrastructure at scale. Specialises in container orchestration, infrastructure-as-code, and designing resilient CI/CD pipelines for fast-moving engineering teams.
+
+EXPERIENCE
+Senior DevOps Engineer — CloudScale Inc., Seattle, WA (2021–Present)
+- Managed multi-region AWS infrastructure supporting 50+ microservices with 99.99% uptime SLA
+- Designed and implemented Kubernetes clusters handling 10K+ pods across production and staging environments
+- Built Terraform modules for reproducible infrastructure provisioning across 3 AWS accounts
+- Automated deployment pipelines with Jenkins, GitHub Actions, and ArgoCD, reducing release cycle from 2 weeks to 2 days
+
+DevOps Engineer — NetSphere Technologies, Denver, CO (2019–2021)
+- Containerised 20+ legacy Java and Python applications using Docker and Docker Compose
+- Implemented centralised logging with ELK stack and monitoring with Prometheus and Grafana
+- Configured Ansible playbooks for server provisioning and configuration management
+- Reduced cloud spending by 30% through right-sizing EC2 instances and implementing auto-scaling policies
+
+Junior Systems Administrator — TechBase Corp., Austin, TX (2018–2019)
+- Managed Linux servers (Ubuntu, CentOS) and performed routine patching and security hardening
+- Wrote Bash and Python scripts for backup automation and system health checks
+
+EDUCATION
+B.Tech Information Technology — NIT Trichy, India (2018)
+
+SKILLS
+AWS, Azure, GCP, Docker, Kubernetes, Terraform, Ansible, Jenkins, GitHub Actions, GitLab CI, CI/CD, Linux, Python, Go, Bash, Prometheus, Grafana, Elasticsearch, PostgreSQL, Redis, Git, Agile, Scrum, JIRA, Microservices, Problem Solving, Leadership

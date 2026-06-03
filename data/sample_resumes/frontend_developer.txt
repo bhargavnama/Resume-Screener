@@ -1,0 +1,28 @@
+Emily Chen
+
+Frontend Developer
+
+CONTACT
+Email: emily.chen@email.com | Phone: +1-555-0303 | Portfolio: emilychen.dev
+
+SUMMARY
+Creative Frontend Developer with 3 years of experience crafting responsive, accessible, and performant web applications. Strong eye for design with expertise in modern JavaScript frameworks and component-driven architecture.
+
+EXPERIENCE
+Frontend Developer — PixelPerfect Studio, Austin, TX (2022–Present)
+- Built and maintained a design system with 40+ reusable React components using TypeScript and Storybook
+- Implemented server-side rendering with Next.js, improving Largest Contentful Paint by 35%
+- Integrated GraphQL APIs with Apollo Client for real-time data fetching
+- Led accessibility audit achieving WCAG 2.1 AA compliance across 15 product pages
+
+Junior Frontend Developer — WebFlow Agency, Portland, OR (2021–2022)
+- Developed responsive landing pages and marketing sites using HTML, CSS, JavaScript, and Vue
+- Created interactive data visualisations using D3.js and Chart.js
+- Collaborated with UX designers in Figma to implement pixel-perfect layouts
+- Optimised bundle sizes with Webpack and code splitting, reducing load time by 28%
+
+EDUCATION
+B.S. Computer Science — University of Washington (2021)
+
+SKILLS
+JavaScript, TypeScript, React, Next.js, Vue, Angular, HTML, CSS, Sass, Tailwind, Node.js, Express, GraphQL, REST, Git, Figma, Sketch, Agile, Scrum, Communication, Problem Solving

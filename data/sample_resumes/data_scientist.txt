@@ -1,0 +1,28 @@
+Marcus Johnson
+
+Data Scientist
+
+CONTACT
+Email: marcus.johnson@email.com | Phone: +1-555-0202 | GitHub: github.com/marcusjohnson
+
+SUMMARY
+Data Scientist with 4 years of experience turning complex datasets into actionable business insights. Expertise in statistical modelling, A/B testing, and building production ML systems for e-commerce and fintech domains.
+
+EXPERIENCE
+Data Scientist — FinEdge Analytics, New York, NY (2022–Present)
+- Built credit risk scoring models using XGBoost and LightGBM, improving default prediction accuracy by 15%
+- Designed and analysed A/B tests for product features, directly impacting $3M in annual revenue decisions
+- Created interactive dashboards in Tableau and Power BI for C-suite stakeholders
+- Developed automated data pipelines using Python, SQL, and Apache Airflow
+
+Junior Data Scientist — RetailIQ, Chicago, IL (2020–2022)
+- Performed customer segmentation using K-means clustering and PCA on 10M+ transaction records
+- Built demand forecasting models with ARIMA and Prophet, reducing inventory waste by 22%
+- Collaborated with engineering to deploy models via REST APIs using Flask and Docker
+
+EDUCATION
+M.S. Data Science — Columbia University (2020)
+B.S. Statistics — University of Michigan (2018)
+
+SKILLS
+Python, R, SQL, PostgreSQL, MySQL, Pandas, NumPy, Scikit-learn, TensorFlow, XGBoost, Spark, Hadoop, Tableau, Power BI, Excel, A/B Testing, Data Analysis, Machine Learning, Deep Learning, Docker, Flask, Git, Agile, Communication, Problem Solving
